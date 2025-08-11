@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calendário de Eventos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="calendarApp">
+    <h1>Calendário de Eventos</h1>
+    <div id="calendar"></div>
+    <a href="index.html">Voltar ao cadastro</a>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Ao carregar essa página, chama a função para renderizar o calendário
+    window.onload = function() {
+      renderizarCalendario(2025, 2028);
+    }
+  </script>
+</body>
+</html>
